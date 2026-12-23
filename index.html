@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="tr"><head><meta charset="utf-8">
+<title>Market kasa sistemi</title>
+<meta name="description" content="Tarayıcıda çalışan market satış ve kasa programı.">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/192.png">
+<link rel="apple-touch-icon" href="icons/192.png">
+<meta name="theme-color" content="#1c1a14">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans:wght@400;600;800&family=Sofia+Sans+Extra+Condensed:wght@700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head><body>
+<div id="app">
+<nav id="nav" aria-label="Bölümler"></nav>
+<div id="main">
+<header id="top"><h1 id="ttl">Market kasa sistemi</h1><button id="sync" data-a="sync" type="button">Açılıyor…</button><button id="who" data-a="who" type="button">Yönetici</button></header>
+<main id="view"><p class="empty">Kasa açılıyor, kayıtlar yükleniyor…</p></main>
+</div>
+<nav id="tabs" aria-label="Kısa menü"></nav>
+</div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="local.js"></script>
+<script src="app.js"></script>
+</body></html>
